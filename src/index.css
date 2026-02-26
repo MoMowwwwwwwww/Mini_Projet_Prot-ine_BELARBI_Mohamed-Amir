@@ -1,0 +1,222 @@
+/* ===========================
+   RESET GLOBAL
+=========================== */
+
+/* Je supprime les marges et paddings par défaut 
+   pour avoir un rendu propre et cohérent */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===========================
+   STYLE GLOBAL DU BODY
+=========================== */
+
+/* Je définis la police principale et un fond en dégradé
+   pour rendre l'application plus moderne visuellement */
+body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* ===========================
+   WRAPPER PRINCIPAL
+=========================== */
+
+/* Je centre toute l’application horizontalement */
+.app {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* ===========================
+   CONTENEUR PRINCIPAL
+=========================== */
+
+/* Je crée une carte centrale avec un fond sombre,
+   des coins arrondis et une ombre pour un effet moderne */
+.container {
+  width: 100%;
+  max-width: 1000px;
+  background: #1f2a3a;
+  padding: 40px;
+  border-radius: 20px;
+  color: white;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* ===========================
+   TITRE
+=========================== */
+
+/* Je centre le titre et j’ajoute un espace en dessous */
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* ===========================
+   SECTION FORMULAIRE
+=========================== */
+
+/* Je place les inputs en ligne avec un espace entre eux */
+.form-section {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+/* Je structure chaque champ avec son label */
+.input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Je rends le label plus discret */
+.input-group label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* Je stylise les champs input */
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  background: #2c3e50;
+  color: white;
+}
+
+/* Je change légèrement la couleur quand l’utilisateur clique */
+input:focus {
+  background: #34495e;
+  outline: none;
+}
+
+/* ===========================
+   MESSAGE D’ERREUR
+=========================== */
+
+/* Je mets un fond rouge pour signaler une erreur */
+.error {
+  background: #e74c3c;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* ===========================
+   SECTION OBJECTIFS
+=========================== */
+
+.objectives {
+  margin-bottom: 30px;
+}
+
+/* Je crée une grille pour les checkboxes */
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+/* Je stylise chaque case comme une petite carte */
+.checkbox-card {
+  background: #2c3e50;
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Effet au survol */
+.checkbox-card:hover {
+  background: #34495e;
+}
+
+/* ===========================
+   BOUTONS EXPORT
+=========================== */
+
+/* Je place les boutons côte à côte */
+.export-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+/* Je stylise les boutons avec une couleur bleue */
+.export-buttons button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #3498db;
+  color: white;
+  cursor: pointer;
+}
+
+/* Effet au survol */
+.export-buttons button:hover {
+  background: #2980b9;
+}
+
+/* ===========================
+   TABLEAU
+=========================== */
+
+/* Je fais en sorte que le tableau prenne toute la largeur */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Je mets un dégradé sur l’en-tête */
+thead {
+  background: linear-gradient(90deg, #3498db, #2980b9);
+}
+
+/* Je centre le texte dans les cellules */
+th,
+td {
+  padding: 12px;
+  text-align: center;
+}
+
+/* Je crée un effet alterné sur les lignes */
+tbody tr:nth-child(even) {
+  background: #2c3e50;
+}
+
+tbody tr:nth-child(odd) {
+  background: #34495e;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+/* Je rends l'application adaptée aux petits écrans */
+@media (max-width: 900px) {
+  .form-section {
+    flex-direction: column;
+  }
+
+  .checkbox-grid {
+    grid-template-columns: 1fr;
+  }
+}
